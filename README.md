@@ -39,7 +39,7 @@ Visit the portfolio: [https://gvasan2001.github.io/gokulavasan.github.io/](https
 
 ---
 
-## 🧠 Sections Included
+'''## 🧠 Sections Included
 
 - 👨‍💻 About Me
 - ⚙️ Skills (Security, Programming, Tools)
@@ -50,7 +50,7 @@ Visit the portfolio: [https://gvasan2001.github.io/gokulavasan.github.io/](https
 - 🏆 Achievements
 - 📚 Trainings & Courses
 - 📝 Blog Articles
-- 📞 Contact Form
+- 📞 Contact Form '''
 
 ---
 
@@ -60,7 +60,7 @@ This site is deployed using [GitHub Pages](https://pages.github.com/), a free an
 
 ---
 
-## 📧 Connect With Me
+'''## 📧 Connect With Me
 
 - 🔗 [Linktree](https://linktr.ee/AdityaBhatt3010)
 - 💼 [LinkedIn](https://www.linkedin.com/in/aditya-bhatt-b61868250/)
@@ -68,7 +68,7 @@ This site is deployed using [GitHub Pages](https://pages.github.com/), a free an
 - 📝 [Medium](https://medium.com/@info.adityabhatt3010)
 - 🛡️ [TryHackMe](https://tryhackme.com/p/info.adityabhatt)
 - 🎖️ [Credly](https://www.credly.com/users/aditya-bhatt3010)
-
+'''
 ---
 
-> Designed & Developed with 💙 by **Aditya Bhatt**
+> Designed & Developed with 💙 by **Gokulavasan**
