@@ -48,7 +48,6 @@ Visit the portfolio: [https://gvasan2001.github.io/gokulavasan.github.io/](https
 - 🐙 [GitHub](https://github.com/gvasan2001)
 - 🛡️ [TryHackMe](https://tryhackme.com/p/gokulavasan640)
 - 🎖️ [Cryptohack](https://cryptohack.org/user/gokulavasan/)
-'''
 ---
 
 > Designed & Developed with 💙 by **Gokulavasan**
