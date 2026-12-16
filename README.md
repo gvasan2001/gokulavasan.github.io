@@ -37,12 +37,27 @@ Visit the portfolio: [https://gvasan2001.github.io/gokulavasan.github.io/](https
     └── README.md # You are here
 ```
 
+## 🧠 Sections Included
+
+- 👨‍💻 About Me
+- ⚙️ Skills (Security, Programming, Tools)
+- 📞 Contact Form
+
+---
+
+
+## 🖥️ Hosting via GitHub Pages
+
+This site is deployed using [GitHub Pages](https://pages.github.com/), a free and reliable method for web hosting directly from your GitHub repository.
+
+
+
 ## 🚧 Work in Progress: 
   This portfolio is actively being updated. I hosted it early instead of waiting for perfection—building first and iterating as I go is my approach.
 
 ---
 
-'''## 📧 Connect With Me
+## 📧 Connect With Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/gokulavasan07/)
 - 🐙 [GitHub](https://github.com/gvasan2001)
